@@ -89,20 +89,6 @@ redirect_from:
     </ol>
   </section>
 
-  <section class="home-section" aria-labelledby="home-resources-title">
-    <div class="home-section__header">
-      <p>04</p>
-      <h3 id="home-resources-title">Student Resources</h3>
-    </div>
-    <div class="home-grid">
-      <article class="home-tile home-tile--teal">
-        <h4><a href="/seu-travel/">东南大学境外参会办理清单</a></h4>
-        <p>按出发前、出行期间和回国后的顺序，整理资助申请、出国境审批与报销流程，含签证费及未出境情形。支持勾选进度和打印。</p>
-        <p>个人整理 · 更新于 2026-09-16</p>
-      </article>
-    </div>
-  </section>
-
   <section class="home-section home-note" aria-label="Website note">
     <p>This site is built from the <a href="https://github.com/academicpages/academicpages.github.io">academicpages</a> template.</p>
   </section>
