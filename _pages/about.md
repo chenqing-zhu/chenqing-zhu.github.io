@@ -32,6 +32,11 @@ redirect_from:
     </div>
     <ol class="home-timeline home-news">
       <li>
+        <span>December 17, 2026</span>
+        <strong>One paper was accepted to ICLR 2027.</strong>
+        <p><a href="https://s3ic-lab.github.io/#news">When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs</a></p>
+      </li>
+      <li>
         <span>May 14, 2026</span>
         <strong>One paper was accepted to USENIX Security 2026.</strong>
         <p><a href="/publication/2026-01-01-when-the-aggregator-cheats">When the Aggregator Cheats: Data-Free Backdoors in Federated LLM-based QA Systems</a></p>
