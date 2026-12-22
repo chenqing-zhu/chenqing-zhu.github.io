@@ -243,6 +243,22 @@
     white-space: nowrap;
   }
 
+  // Keep long email addresses readable within the sidebar.
+  li.author__email {
+    display: flex;
+    align-items: baseline;
+    white-space: normal;
+
+    i {
+      flex-shrink: 0;
+    }
+
+    span {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+  }
+
   a {
     display: block;
     margin-bottom: 5px;
