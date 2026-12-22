@@ -57,6 +57,14 @@ Selected Publications
 Research Experience
 ======
 
+**BABA: Dual-Key Backdoors in Multimodal Large Language Models**  
+Research Project \| Southeast University \| January–December 2026  
+*Accepted at ICLR 2027*
+
+* Identified text-trigger dominance in dual-key backdoors and explained the mismatch between visual representation changes and their influence on model responses.
+* Developed BABA, combining residual-based visual trigger construction with a necessity penalty to strengthen dependence on both image and text triggers.
+* Demonstrated high joint-trigger attack success and low single-trigger activation across datasets, model architectures, and fine-tuning settings, while maintaining clean-task performance.
+
 **Data-Free Backdoors in Federated LLM-based QA Systems**  
 Research Project \| Southeast University \| 2024 - 2026
 
