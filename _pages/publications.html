@@ -38,7 +38,7 @@ archive_class: archive--publications
           <p class="publication-summary">{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}</p>
         {% endif %}
 
-        {% if post.paperurl or post.arxivurl or post.slidesurl %}
+        {% if post.paperurl or post.arxivurl or post.codeurl or post.slidesurl %}
           <p class="publication-links">
             {% assign has_publication_link = false %}
             {% if post.paperurl %}
@@ -48,6 +48,11 @@ archive_class: archive--publications
             {% if post.arxivurl %}
               {% if has_publication_link %}<span>/</span>{% endif %}
               <a href="{{ post.arxivurl }}">arXiv</a>
+              {% assign has_publication_link = true %}
+            {% endif %}
+            {% if post.codeurl %}
+              {% if has_publication_link %}<span>/</span>{% endif %}
+              <a href="{{ post.codeurl }}">Code</a>
               {% assign has_publication_link = true %}
             {% endif %}
             {% if post.slidesurl %}
