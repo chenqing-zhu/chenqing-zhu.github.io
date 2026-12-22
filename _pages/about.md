@@ -34,7 +34,7 @@ redirect_from:
       <li>
         <span>December 17, 2026</span>
         <strong>One paper was accepted to ICLR 2027.</strong>
-        <p><a href="https://s3ic-lab.github.io/#news">When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs</a></p>
+        <p><a href="/publication/2027-01-01-when-text-dominates">When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs</a> · <a href="https://arxiv.org/abs/2612.34403">arXiv</a> · <a href="https://github.com/S3IC-Lab/BABA">Code</a></p>
       </li>
       <li>
         <span>May 14, 2026</span>

@@ -46,11 +46,13 @@ Major: Software Engineering, GPA: 3.9/4.0, Ranking: 1/79
 Selected Publications
 ======
 
-1. **C. Zhu**, Y. Dai, Y. Tian, Q. Li, and S. Li, "When the Aggregator Cheats: Data-Free Backdoors in Federated LLM-based QA Systems," in *Proceedings of the 35th USENIX Security Symposium*, 2026. Accepted.
+1. **C. Zhu**, Y. Dai, J. Dong, H. Peng, and S. Li, "When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs," *International Conference on Learning Representations (ICLR)*, 2027. Accepted. [arXiv](https://arxiv.org/abs/2612.34403) · [Code](https://github.com/S3IC-Lab/BABA)
 
-2. **C. Zhu** and S. Li, "Client-Driven Federated Learning under Dynamic Mixtures of Distributions," in *Proceedings of the 21st International Conference on Wireless Algorithms, Systems, and Applications (WASA)*, 2026. Accepted.
+2. **C. Zhu**, Y. Dai, Y. Tian, Q. Li, and S. Li, "When the Aggregator Cheats: Data-Free Backdoors in Federated LLM-based QA Systems," in *Proceedings of the 35th USENIX Security Symposium*, pp. 241–260, 2026. [Paper](https://www.usenix.org/conference/usenixsecurity26/presentation/zhu-chenqing) · [Code](https://github.com/S3IC-Lab/when-aggregator-cheats-artifact)
 
-3. J. Xie, **C. Zhu**, and S. Li, "FedMeS: Personalized Federated Continual Learning Leveraging Local Memory," *Federated Learning Workshop at IJCAI*, 2023; arXiv preprint arXiv:2404.12710, 2024.
+3. **C. Zhu** and S. Li, "Client-Driven Federated Learning under Dynamic Mixtures of Distributions," in *Proceedings of the 21st International Conference on Wireless Algorithms, Systems, and Applications (WASA)*, 2026. Accepted.
+
+4. J. Xie, **C. Zhu**, and S. Li, "FedMeS: Personalized Federated Continual Learning Leveraging Local Memory," *Federated Learning Workshop at IJCAI*, 2023; arXiv preprint arXiv:2404.12710, 2024.
 
 Research Experience
 ======

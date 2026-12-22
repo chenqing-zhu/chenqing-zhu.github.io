@@ -49,7 +49,7 @@ layout: default
       <section class="page__content" itemprop="text">
         {{ content }}
 
-        {% if page.paperurl or page.arxivurl or page.slidesurl %}
+        {% if page.paperurl or page.arxivurl or page.codeurl or page.slidesurl %}
           <p class="pub-links" style="font-size: smaller">
             {% assign has_publication_link = false %}
             {% if page.paperurl %}
@@ -58,6 +58,10 @@ layout: default
             {% endif %}
             {% if page.arxivurl %}
               {% if has_publication_link %} | {% endif %}<a href="{{ page.arxivurl }}">arXiv</a>
+              {% assign has_publication_link = true %}
+            {% endif %}
+            {% if page.codeurl %}
+              {% if has_publication_link %} | {% endif %}<a href="{{ page.codeurl }}">Code</a>
               {% assign has_publication_link = true %}
             {% endif %}
             {% if page.slidesurl %}

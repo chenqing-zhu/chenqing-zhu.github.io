@@ -54,7 +54,7 @@
     <p class="archive__item-excerpt" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p></p>
     {% endif %}
     
-    {% if post.paperurl or post.arxivurl or post.slidesurl %}
+    {% if post.paperurl or post.arxivurl or post.codeurl or post.slidesurl %}
       <p class="pub-links">
         {% assign has_publication_link = false %}
         {% if post.paperurl %}
@@ -63,6 +63,10 @@
         {% endif %}
         {% if post.arxivurl %}
           {% if has_publication_link %} | {% endif %}<a href="{{ post.arxivurl }}">arXiv</a>
+          {% assign has_publication_link = true %}
+        {% endif %}
+        {% if post.codeurl %}
+          {% if has_publication_link %} | {% endif %}<a href="{{ post.codeurl }}">Code</a>
           {% assign has_publication_link = true %}
         {% endif %}
         {% if post.slidesurl %}
