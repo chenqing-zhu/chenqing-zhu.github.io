@@ -12,7 +12,7 @@ redirect_from:
     <p class="home-eyebrow">PhD Student - Southeast University</p>
     <h2 id="home-intro-title">Researcher in federated learning, trustworthy AI, and multimodal large models.</h2>
     <p class="home-lede">
-      I am a second-year PhD student at
+      I am a third-year PhD student at
       <a href="https://s3di-lab.github.io/">S<sup>3</sup>IC Lab</a>,
       Southeast University, advised by
       <a href="https://s3di-lab.github.io/projects/about_lsz_f/">Professor LI Songze</a>.
